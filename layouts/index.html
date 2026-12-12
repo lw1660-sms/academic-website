@@ -1,0 +1,27 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">ACADEMIC · RESEARCHER · PHYSICIST</p>
+    <h1>Physics, computation<br><span>and human health.</span></h1>
+    <p class="lead">Research across quantum control, medical imaging and spectroscopy, AI-enabled biomarker quantification, and adaptive neurofeedback.</p>
+    <div class="hero-actions"><a class="button" href="/research/">Explore research <span aria-hidden="true">↗</span></a><a class="text-link" href="/publications/">Publications</a></div>
+  </div>
+  <aside class="profile-panel">
+    <div class="portrait-placeholder" aria-label="Portrait placeholder"><span>SM</span></div>
+    <p class="profile-name">Sophie M Shermer</p>
+    <p class="profile-role">Academic researcher</p>
+    <div class="profile-links"><a href="{{ site.Params.orcid }}">ORCID ↗</a><a href="{{ site.Params.scholar }}">Google Scholar ↗</a></div>
+  </aside>
+</section>
+<section class="section-intro">
+  <p class="eyebrow">RESEARCH AREAS</p><h2>Connected disciplines.<br>Shared questions.</h2>
+  <p class="section-lead">I develop and apply physical, computational and data-driven methods to understand complex systems and extract meaningful information from measurement.</p>
+</section>
+<section class="research-grid">
+  <a class="research-card" href="/research/"><span class="card-number">01 / CONTROL</span><h3>Quantum control<br>and engineering</h3><span class="card-arrow">↗</span></a>
+  <a class="research-card" href="/research/"><span class="card-number">02 / MEASUREMENT</span><h3>Medical imaging<br>and spectroscopy</h3><span class="card-arrow">↗</span></a>
+  <a class="research-card" href="/research/"><span class="card-number">03 / COMPUTATION</span><h3>AI and biomarker<br>quantification</h3><span class="card-arrow">↗</span></a>
+  <a class="research-card" href="/research/"><span class="card-number">04 / ADAPTATION</span><h3>Adaptive<br>neurofeedback</h3><span class="card-arrow">↗</span></a>
+</section>
+<section class="closing-band"><div><p class="eyebrow">RESEARCH OUTPUTS</p><h2>Explore the work.</h2></div><a class="button button-light" href="/publications/">View publications ↗</a></section>
+{{ end }}

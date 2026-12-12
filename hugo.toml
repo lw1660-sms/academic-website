@@ -1,0 +1,38 @@
+baseURL = "https://quantumcontrol.info/"
+languageCode = "en-gb"
+title = "Sophie M Shermer"
+theme = ""
+enableRobotsTXT = true
+
+[params]
+  description = "Research at the intersection of physics, computation and human health."
+  orcid = "https://orcid.org/0000-0002-5530-7750"
+  scholar = "https://scholar.google.com/citations?hl=en&user=ViCpkpYAAAAJ"
+  linkedin = ""
+  portrait = "/images/portrait.jpg"
+
+[menus]
+  [[menus.main]]
+    name = "Research"
+    pageRef = "/research"
+    weight = 10
+  [[menus.main]]
+    name = "Publications"
+    pageRef = "/publications"
+    weight = 20
+  [[menus.main]]
+    name = "Teaching"
+    pageRef = "/teaching"
+    weight = 30
+  [[menus.main]]
+    name = "Outreach"
+    pageRef = "/outreach"
+    weight = 40
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 50
+  [[menus.main]]
+    name = "Contact"
+    pageRef = "/contact"
+    weight = 60
